@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+.next-dev/
+**/.next-dev/
+out/
+dist/
+.env
+**/.env
+**/.env.local
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store

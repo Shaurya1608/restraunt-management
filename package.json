@@ -1,0 +1,19 @@
+{
+  "name": "restaurant-management-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant Restaurant Management SaaS — Modular Monolith Backend + Role-Based Next.js Frontend",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm --prefix backend run dev\" \"npm --prefix restaurant-platform run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix restaurant-platform run dev",
+    "seed:menu": "npm --prefix backend run seed:menu",
+    "db:reset": "npm --prefix backend run db:reset",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix restaurant-platform run build",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix restaurant-platform install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
